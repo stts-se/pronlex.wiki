@@ -4,7 +4,7 @@
 
 [Admin GUI](https://github.com/stts-se/pronlex/wiki/Admin-GUI)
 
-User GUI
+[User GUI](https://github.com/stts-se/pronlex/wiki/User-GUI)
 
 Validation
 
