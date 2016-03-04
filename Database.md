@@ -7,7 +7,7 @@ The database API is written i Go, and sits behind a HTTP server.
 
 ----
 
-
+* Update entry
 * Statistics
 * Batch validation
 * Update entry
