@@ -1,7 +1,8 @@
+* Admin login
 * Create new lexicon
 * Import lexicon entries from file
 * Create phonetic symbol set definition and mapping to IPA
 * Add users
-* Set privileges
+* User privileges
 * Rename lexicon
 * Rename symbol sets
