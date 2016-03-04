@@ -9,3 +9,7 @@
 [Validation](https://github.com/stts-se/pronlex/wiki/Validation)
 
 [HTTP server](https://github.com/stts-se/pronlex/wiki/HTTP-server)
+
+----
+
+Add a few more publicly available pronunciation dictionaries (currently only a Swedish): British English, American English and perhaps Norwegian and Danish.
