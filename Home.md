@@ -1,6 +1,6 @@
 # Components/functionality
 
-Database
+[Database](https://github.com/stts-se/pronlex/wiki/Database)
 
 Admin GUI
 
