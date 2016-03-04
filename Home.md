@@ -6,7 +6,7 @@
 
 [User GUI](https://github.com/stts-se/pronlex/wiki/User-GUI)
 
-Validation
+[Validation](https://github.com/stts-se/pronlex/wiki/Validation)
 
 HTTP server
 
