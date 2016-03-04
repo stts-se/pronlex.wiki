@@ -1,3 +1,17 @@
-Currently Sqlite3, but since is has not built in support for regular expressions, we should probably move to Postresql.
+The database component comprises an SQL database and a database API for searching for and updating lexicon entries.
 
-(In Sqlite3, you can call external regular expression libraries if you add such a function call of your own, but then you have support this dependency.) 
+
+Currently the dabase is Sqlite3, but since this has no built in support for regular expressions, we should probably move to Postresql. (In Sqlite3, you can call external regular expression libraries if you add such a function call of your own, but then you have support this dependency.) 
+
+The database API is written i Go, and sits behind a HTTP server.
+
+----
+
+
+* Statistics
+* Batch validation
+* Update entry
+* Admin: 
+- load lexicon from file
+- rename lexicon
+- create symbol set table
