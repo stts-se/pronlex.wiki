@@ -15,3 +15,4 @@ The database API is written i Go, and sits behind a HTTP server.
   * load lexicon from file
   * rename lexicon
   * create symbol set table
+* Report lexical coverage of some text/set of words
