@@ -16,3 +16,4 @@
 
 * Add a few more publicly available pronunciation dictionaries (currently only a Swedish): British English, American English and perhaps Norwegian and Danish.
 * Define a text format for importing and exporting lexica  
+* Implement the symbolset(-mapper) for the new Go environment
