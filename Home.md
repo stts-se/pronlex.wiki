@@ -2,7 +2,7 @@
 
 [Database](https://github.com/stts-se/pronlex/wiki/Database)
 
-Admin GUI
+[Admin GUI](https://github.com/stts-se/pronlex/wiki/Admin-GUI)
 
 User GUI
 
