@@ -8,7 +8,7 @@
 
 [Validation](https://github.com/stts-se/pronlex/wiki/Validation)
 
-HTTP server
+[HTTP server](https://github.com/stts-se/pronlex/wiki/HTTP-server)
 
 
 * Validation component on server side. Client/editor calls validation via rest api.
