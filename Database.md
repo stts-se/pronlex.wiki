@@ -17,3 +17,5 @@ The database API is written i Go, and sits behind an HTTP server.
   * create symbol set table
 * Report lexical coverage of some text/set of words
 * Add entry status
+* Key/value tags
+* Word parts: start, mid, end
