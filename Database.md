@@ -12,6 +12,6 @@ The database API is written i Go, and sits behind a HTTP server.
 * Batch validation
 * Update entry
 * Admin: 
-- load lexicon from file
-- rename lexicon
-- create symbol set table
+  * load lexicon from file
+  * rename lexicon
+  * create symbol set table
