@@ -1,4 +1,15 @@
-# Components
+# Components/functionality
+
+Database
+
+Admin GUI
+
+User GUI
+
+Validation
+
+HTTP server
+
 
 * Validation component on server side. Client/editor calls validation via rest api.
 * General validation (true for all lexicons)
