@@ -3,7 +3,7 @@ The database component comprises an SQL database and a database API for searchin
 
 Currently the dabase is Sqlite3, but since this has no built in support for regular expressions, we should probably move to Postresql. (In Sqlite3, you can call external regular expression libraries if you add such a function call of your own, but then you have support this dependency.) 
 
-The database API is written i Go, and sits behind a HTTP server.
+The database API is written i Go, and sits behind an HTTP server.
 
 ----
 
@@ -16,3 +16,4 @@ The database API is written i Go, and sits behind a HTTP server.
   * rename lexicon
   * create symbol set table
 * Report lexical coverage of some text/set of words
+* Add entry status
