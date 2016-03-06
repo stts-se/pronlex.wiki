@@ -19,3 +19,5 @@ The database API is written i Go, and sits behind an HTTP server.
 * Add entry status
 * Key/value tags
 * Word parts: start, mid, end
+* Comments on entries (or use key/value tag?)
+* Comments on transcriptions (or use key/value tag?)
