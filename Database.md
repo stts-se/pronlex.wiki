@@ -18,6 +18,6 @@ The database API is written i Go, and sits behind an HTTP server.
 * Report lexical coverage of some text/set of words
 * Add entry status
 * Key/value tags
-* Word parts: start, mid, end
+* Word types: full, start, mid, end
 * Comments on entries (or use key/value tag?)
 * Comments on transcriptions (or use key/value tag?)
