@@ -15,6 +15,7 @@
 # General
 
 * Add a few more publicly available pronunciation dictionaries (currently only a Swedish one): British English, American English and perhaps Norwegian and Danish. 
+* Convert transcriptions of existing lexica (e.g. NST: insert phoneme delimiter, etc. Cf existing internal Scala code) 
 * Add lexicon data to repo.
 * Define a text format for importing and exporting lexica  
 * Implement the symbolset(-mapper) for the new Go environment
