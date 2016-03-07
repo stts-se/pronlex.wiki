@@ -10,7 +10,6 @@ The database API is written i Go, and sits behind an HTTP server.
 * Update entry
 * Statistics
 * Batch validation
-* Update entry
 * Admin: 
   * load lexicon from file
   * rename lexicon
