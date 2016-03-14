@@ -6,6 +6,7 @@
 * De-/recompounding for automatic transcriptions
 * Status with timestamp
 * Comments (with timestamp?)
+* Search box (OK with like instead of regexp implementation?)
 * Export function
 * ... and editor/entry list/admin gui, etc
 
