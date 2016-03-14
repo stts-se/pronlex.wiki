@@ -1,3 +1,14 @@
+# TODO / Norwegian use case
+* Import function
+* Validation
+* Synthesize transcriptons
+* G2P
+* De-/recompounding for automatic transcriptions
+* Status with timestamp
+* Comments (with timestamp?)
+* Export function
+* ... and editor/entry list/admin gui, etc
+
 # Components/functionality
 
 [Database](https://github.com/stts-se/pronlex/wiki/Database)
