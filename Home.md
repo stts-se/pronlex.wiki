@@ -8,6 +8,7 @@
 * Comments (with timestamp?)
 * Search box (OK with like instead of regexp implementation?)
 * Export function
+* Easy installation
 * ... and editor/entry list/admin gui, etc
 
 # Components/functionality
