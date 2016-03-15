@@ -32,3 +32,8 @@
 * Add lexicon data to repo.
 * Define a text format for importing and exporting lexica  
 * Implement the symbolset(-mapper) for the new Go environment
+
+
+----
+
+select entry.strn, lemma.strn from entry left join lemma2entry on lemma2entry.entryid = entry.id left join lemma on lemma.id = lemma2entry.lemmaid;
