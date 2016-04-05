@@ -1,4 +1,4 @@
-# TODO / Norwegian use case
+# TODO / Use case
 * Import function
 * Validation
 * Synthesize transcriptions
@@ -38,5 +38,3 @@
 
 
 ----
-
-select entry.strn, lemma.strn from entry left join lemma2entry on lemma2entry.entryid = entry.id left join lemma on lemma.id = lemma2entry.lemmaid;
