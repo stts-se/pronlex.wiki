@@ -6,8 +6,7 @@ Currently the dabase is Sqlite3, but since this has no built in support for regu
 The database API is written i Go, and sits behind an HTTP server.
 
 ----
-
-* Update entry
+* Test whether https://github.com/dlclark/regexp2 would speed up Sqlite3 regexp search?
 * Statistics
 * Batch validation
 * Admin: 
@@ -15,7 +14,6 @@ The database API is written i Go, and sits behind an HTTP server.
   * rename lexicon
   * create symbol set table
 * Report lexical coverage of some text/set of words
-* Add entry status
 * Key/value tags
 * Word types: full, start, mid, end
 * Comments on entries (or use key/value tag?)
