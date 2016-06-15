@@ -1,1 +1,0 @@
-HTTP API that accepts search queries (JSON) and serves sets of lexicon entries. Also accepts update requests of lexicon entries.
