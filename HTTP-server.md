@@ -17,6 +17,12 @@ Example: create a new lexicon (`id=0` is not required), with name `sv.se.nst` an
 
 The lexicon name will be down-cased.
 
+To update the name of a lexicon or its symbol set, add the database id of the lexicon:
+
+
+    $BASE_URL/admin/insertorupdatelexicon?id=19&name="sv.se.nst.v1"&symbolsetname="nst-SAMPA.v1"
+
+
 
 **Delete a complete lexicon, with database id 12:**
 
