@@ -64,7 +64,7 @@ Request statistics for lexicon with database id 20:
     $BASE_URL/lexiconstats?id=20
 
 
-Returns JSON string representing the `dbapi.LexiconStats` struct. Currently, the only information returned is the lexicon id and the number of entries of the lexicon. 
+Returns JSON string representing the [[dbapi.LexStats struct|https://godoc.org/github.com/stts-se/pronlex/dbapi#LexStats]]. Currently, the only information returned is the lexicon id and the number of entries of the lexicon. 
 
 Example:
 
