@@ -7,6 +7,14 @@ $BASE_URL: the URL to the lexserver (in JavaScript, this can be obtained for ins
 
 ---
 
+** List the existing lexica of the database **
+
+    listlexicons
+    $BASE_URL/listlexicons
+
+
+Returns a JSON string with a list of lexicons (database id, name, symbol set name).
+
 **Create/name a new lexicon and symbol set**
 
     admin/insertorupdatelexicon
