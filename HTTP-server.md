@@ -39,7 +39,7 @@ Note that this only defines the lexicon, no entries or other data have been adde
     /admin/deletelexicon
 
 
-Delete (empty) lexicon with database id 16: 
+Example: delete (empty) lexicon with database id 16: 
 
     $BASE_URL/admin/deletelexicon?id=16
 
