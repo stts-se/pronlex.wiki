@@ -7,7 +7,7 @@ $BASE_URL: the URL to the lexserver (in JavaScript, this can be obtained for ins
 
 ---
 
-** List the existing lexica of the database **
+**List the existing lexica of the database**
 
     listlexicons
     $BASE_URL/listlexicons
