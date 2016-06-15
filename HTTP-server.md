@@ -16,7 +16,7 @@ $BASE_URL: the URL to the lexserver (in JavaScript, this can be obtained for ins
 
 Returns a JSON string with a list of lexicons (database id, name, symbol set name).
 
-**Create/name a new lexicon and symbol set**
+**Create/name/update a new lexicon and symbol set**
 
     admin/insertorupdatelexicon
 
@@ -32,6 +32,7 @@ To update the name of a lexicon or its symbol set, add the database id of the le
     $BASE_URL/admin/insertorupdatelexicon?id=19&name="sv.se.nst.v1"&symbolsetname="nst-SAMPA.v1"
 
 
+Note that this only defines the lexicon, no entries or other data have been added (a lexicon may be empty).
 
 **Delete a complete lexicon, with database id 12:**
 
