@@ -54,3 +54,23 @@ If the lexicon contains entries, an error will be returned.
 
 This call may take several seconds.
 
+
+**Lexicon statistics**
+
+    lexiconstats
+
+Request statistics for lexicon with database id 20:
+
+    $BASE_URL/lexiconstats?id=20
+
+
+Returns JSON string representing the `dbapi.LexiconStats` struct. Currently, the only information returned is the lexicon id and the number of entries of the lexicon. 
+
+Example:
+
+    {
+      LexiconID: 20,
+      Entries: 30000
+    }
+
+
