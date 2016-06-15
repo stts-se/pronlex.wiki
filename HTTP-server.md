@@ -34,6 +34,18 @@ To update the name of a lexicon or its symbol set, add the database id of the le
 
 Note that this only defines the lexicon, no entries or other data have been added (a lexicon may be empty).
 
+**Delete an empty lexicon**
+
+    /admin/deletelexicon
+
+
+Delete (empty) lexicon with database id 16: 
+
+    $BASE_URL/admin/deletelexicon?id=16
+
+If the lexicon contains entries, an error will be returned.
+
+
 **Delete a complete lexicon, with database id 12:**
 
     admin/superdeletelexicon
