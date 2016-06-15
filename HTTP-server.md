@@ -52,5 +52,5 @@ If the lexicon contains entries, an error will be returned.
 
     $BASE_URL/admin/superdeletelexicon?id=12`
 
-This call may take a few seconds.
+This call may take several seconds.
 
