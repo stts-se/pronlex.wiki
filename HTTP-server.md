@@ -81,7 +81,8 @@ Example:
 
 where `file` is the name of a local file on the server's download area:
 
-   $BASE_URL/download?file=sv.se.nst.txt.gz
+
+     $BASE_URL/download?file=sv.se.nst.txt.gz
 
 
 (returns error if the file does not exist on the server)
