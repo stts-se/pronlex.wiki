@@ -73,4 +73,11 @@ Example:
       Entries: 30000
     }
 
+**Download file**
+
+    download
+    
+    param: file
+
+where `file` is the name of a local file on the server's download area. 
 
