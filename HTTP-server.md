@@ -73,6 +73,18 @@ Example:
       Entries: 30000
     }
 
+
+**Export lexicon to a text file**
+
+     admin/exportlexicon
+   
+     param: lexicon db id
+   
+     admin/exportlexicon?id=3 
+
+this call returns the resulting file name of download server area. The export file can be retrieved using the `download` call.
+
+
 **Download file**
 
     download
