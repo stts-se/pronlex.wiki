@@ -68,10 +68,14 @@ Returns JSON string representing the [[dbapi.LexStats struct|https://godoc.org/g
 
 Example:
 
+
     {
-      LexiconID: 20,
-      Entries: 30000
-    }
+       lexiconId: 1,
+       entries: 927167,
+       statusFrequencies: [
+          "imported	927167"
+       ]
+}
 
 
 **Upload lexicon text file to lexicon server**
