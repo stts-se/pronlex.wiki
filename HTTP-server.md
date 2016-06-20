@@ -64,7 +64,7 @@ Request statistics for lexicon with database id 20:
     $BASE_URL/lexiconstats?id=20
 
 
-Returns JSON string representing the [[dbapi.LexStats struct|https://godoc.org/github.com/stts-se/pronlex/dbapi#LexStats]]. Currently, the only information returned is the lexicon id and the number of entries of the lexicon. 
+Returns JSON string representing the [[dbapi.LexStats struct|https://godoc.org/github.com/stts-se/pronlex/dbapi#LexStats]]. Currently, the only information returned is the lexicon id, the number of entries of the lexicon and the frequencies of the different entry statuses. 
 
 Example:
 
@@ -75,8 +75,9 @@ Example:
        statusFrequencies: [
           "imported	927167"
        ]
-}
+    }
 
+(In the above example, there are 927167 entries and all have the same status, "imported".)
 
 **Upload lexicon text file to lexicon server**
 
