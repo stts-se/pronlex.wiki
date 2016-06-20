@@ -74,6 +74,20 @@ Example:
     }
 
 
+**Upload lexicon text file to lexicon server**
+
+     
+      /admin/lexiconfileupload
+      method: POST
+
+      params: 
+       lexicon_id
+       lexicon_name
+       symbolset_name
+       upload_file
+
+
+
 **Export lexicon to a text file**
 
      admin/exportlexicon
