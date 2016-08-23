@@ -1,4 +1,5 @@
 Initial setup for lexicon resources (should only be done once)
+Git repo for lexicon data: https://github.com/stts-se/lexdata
 
 # CMU dict
 US English lexicon downloaded 2016-08-23
