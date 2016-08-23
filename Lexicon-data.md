@@ -1,6 +1,4 @@
-# Lexicon data
- 
-## CMU dict, initial setup (should only be done once)
+# CMU dict, initial setup (should only be done once)
 US English lexicon http://www.speech.cs.cmu.edu/cgi-bin/cmudict 2016-08-23
  1. Downloaded lexicon file `cmudict-0.7b`
  2. Converted `cmudict-0.7b` to `cmudict-0.7b.utf8` using the following command (or similar):
