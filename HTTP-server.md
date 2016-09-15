@@ -11,7 +11,7 @@ $BASE_URL: the URL to the lexserver (in JavaScript, this can be obtained for ins
 
     listlexicons
 
-    $BASE_URL/listlexicons
+    $BASE_URL/lexicon/listlexicons
 
 
 Returns a JSON string with a list of lexicons (database id, name, symbol set name).
@@ -57,11 +57,11 @@ This call may take several seconds.
 
 **Lexicon statistics**
 
-    lexiconstats
+    lexicon/stats
 
 Request statistics for lexicon with database id 20:
 
-    $BASE_URL/lexiconstats?id=20
+    $BASE_URL/lexicon/stats?id=20
 
 
 Returns JSON string representing the [[dbapi.LexStats struct|https://godoc.org/github.com/stts-se/pronlex/dbapi#LexStats]]. Currently, the only information returned is the lexicon id, the number of entries of the lexicon and the frequencies of the different entry statuses. 
