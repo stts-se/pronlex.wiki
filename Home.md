@@ -1,16 +1,18 @@
 
 # Components/functionality
 
-[Database](https://github.com/stts-se/pronlex/wiki/Database)
+[Database]
 
-[Admin GUI](https://github.com/stts-se/pronlex/wiki/Admin-GUI)
+[HTTP server]
 
-[User GUI](https://github.com/stts-se/pronlex/wiki/User-GUI)
+[Admin GUI]
 
-[Validation](https://github.com/stts-se/pronlex/wiki/Validation)
+[User GUI]
 
-[Lexicon data](https://github.com/stts-se/lexdata) (separate repository)
+[Validation]
 
-[HTTP server](https://github.com/stts-se/pronlex/wiki/HTTP-server)
+[Lexicon data](https://github.com/stts-se/lexdata) (external repository)
+
+[Documentation]
 
 ----
