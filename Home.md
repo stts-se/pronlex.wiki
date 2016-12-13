@@ -1,18 +1,3 @@
-# TODO / Use case
-* Import function
-* Validation
-* Synthesize transcriptions
-* G2P
-* De-/recompounding for automatic transcriptions
-* Status with timestamp
-* Comments (with timestamp?)
-* Search box (OK with like instead of regexp implementation?)
-* Improved search: 
-   * instead of Query struct: list of operators/operands of a few kinds (search criteria)
-   * add "not" to negate search criteria
-* Export function
-* Easy installation
-* ... and editor/entry list/admin gui, etc
 
 # Components/functionality
 
